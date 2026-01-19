@@ -1,1 +1,1 @@
-console.log("Hei Git!");
+console.log("Hei git!");
